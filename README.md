@@ -1,16 +1,64 @@
-# React + Vite
+# STORIES
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Where silence speaks. Where shadows remember.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+STORIES is a cinematic digital storytelling platform designed
+for readers and creative writers. It combines immersive
+visual design with a dedicated story-writing experience.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Cinematic user interface
+- User registration and authentication
+- Story reading and discovery
+- Dedicated Writing Studio
+- Classic Story Editor
+- User profiles
+- Protected routes
+- Firebase integration
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|------------|---------|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| CSS | User interface and styling |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Database |
+| Firebase Storage | Media storage |
+| Vite | Development and build tool |
+
+## Getting Started
+
+Clone the repository:
+
+git clone https://github.com/krishna9424-wa/Stories.git
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+## Developer
+
+**Krishna Karmveer**
+
+B.Tech Computer Science and Engineering
+Graduating in 2027
+
+GitHub: https://github.com/krishna9424-wa
+
+## Project Status
+
+Personal development project — continuously learning,
+building and improving.
+
+---
+
+Every story deserves a place to exist.
