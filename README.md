@@ -2,6 +2,8 @@
 
 > Where silence speaks. Where shadows remember.
 
+**[View Live Website →](https://transcendent-pegasus-f7eb43.netlify.app/home)**
+
 ## About the Project
 
 STORIES is a cinematic digital storytelling platform designed
